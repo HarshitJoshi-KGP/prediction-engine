@@ -1,0 +1,13 @@
+station,tuned_here,ridge_mae,mixed_mae,boosting_mae,mixed_vs_ridge_pct
+Aotizhongxin,True,28.438,19.275,17.773,32.22
+Changping,False,24.599,16.207,13.656,34.115
+Dingling,False,27.678,18.927,16.761,31.618
+Dongsi,False,24.938,17.263,13.665,30.777
+Guanyuan,False,27.786,18.034,15.993,35.097
+Gucheng,False,25.151,16.731,14.013,33.476
+Huairou,False,30.201,20.458,18.418,32.259
+Nongzhanguan,False,25.771,15.666,13.156,39.21
+Shunyi,False,26.458,18.106,15.084,31.566
+Tiantan,False,26.263,17.415,14.998,33.691
+Wanliu,False,24.542,14.797,14.338,39.707
+Wanshouxigong,False,26.986,17.019,14.617,36.932

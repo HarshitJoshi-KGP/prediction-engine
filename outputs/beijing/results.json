@@ -1,0 +1,116 @@
+{
+  "data": "beijing_Aotizhongxin.csv",
+  "split": "time",
+  "n_train_val_test": [
+    19089,
+    6363,
+    6363
+  ],
+  "baselines": {
+    "ridge_test_mae": 28.437683056371323,
+    "hist_gb_test_mae": 17.7728549933851
+  },
+  "sweep": [
+    {
+      "K": 1,
+      "val_mae": 24.672498714761865,
+      "test_mae": 28.437730666546237,
+      "oracle_val_mae": 24.672498714761865,
+      "iters": 1
+    },
+    {
+      "K": 2,
+      "val_mae": 18.650395818179938,
+      "test_mae": 21.669744422667442,
+      "oracle_val_mae": 14.097275174940139,
+      "iters": 22
+    },
+    {
+      "K": 3,
+      "val_mae": 17.925296506756467,
+      "test_mae": 20.50598572645273,
+      "oracle_val_mae": 10.256592205397768,
+      "iters": 66
+    },
+    {
+      "K": 4,
+      "val_mae": 17.386710143709372,
+      "test_mae": 19.992150152836746,
+      "oracle_val_mae": 8.129927194512442,
+      "iters": 68
+    },
+    {
+      "K": 5,
+      "val_mae": 17.100365559894314,
+      "test_mae": 19.933658755864236,
+      "oracle_val_mae": 6.938417203144524,
+      "iters": 91
+    },
+    {
+      "K": 6,
+      "val_mae": 16.708672242498345,
+      "test_mae": 19.206837988989452,
+      "oracle_val_mae": 5.671690876887824,
+      "iters": 80
+    },
+    {
+      "K": 8,
+      "val_mae": 16.64947430487368,
+      "test_mae": 19.02455246494206,
+      "oracle_val_mae": 4.2496265518678396,
+      "iters": 97
+    },
+    {
+      "K": 10,
+      "val_mae": 15.909767646313947,
+      "test_mae": 18.657536492802777,
+      "oracle_val_mae": 3.413822260884529,
+      "iters": 100
+    },
+    {
+      "K": 12,
+      "val_mae": 16.261301463603683,
+      "test_mae": 18.57612588091582,
+      "oracle_val_mae": 2.740715444320474,
+      "iters": 100
+    },
+    {
+      "K": 16,
+      "val_mae": 15.77771532786231,
+      "test_mae": 18.292431699469766,
+      "oracle_val_mae": 2.174941286049928,
+      "iters": 100
+    }
+  ],
+  "k_knee": 3,
+  "k_best_val": 16,
+  "alt_vs_em": {
+    "alt": {
+      "val_mae": 17.925296506756467,
+      "test_mae": 20.50598572645273,
+      "iters": 66,
+      "fit_seconds": 1.923,
+      "converged": true
+    },
+    "em": {
+      "val_mae": 17.031069424053946,
+      "test_mae": 19.345508641432286,
+      "iters": 42,
+      "fit_seconds": 2.073,
+      "converged": true
+    }
+  },
+  "tuned": {
+    "params": {
+      "optimizer": "em",
+      "svm_C": 10,
+      "svm_gamma": 0.05,
+      "ridge": 0.1
+    },
+    "val_mae": 16.914204458515133,
+    "test_mae": 19.275188009986266,
+    "gate_accuracy_test": 0.6102467389596102
+  },
+  "improvement_vs_ridge_pct": 32.21955539845658,
+  "improvement_vs_hist_gb_pct": -8.452963900061764
+}

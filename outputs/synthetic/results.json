@@ -1,0 +1,116 @@
+{
+  "data": "synthetic (NOT real AQI data)",
+  "split": "random",
+  "n_train_val_test": [
+    3000,
+    1000,
+    1000
+  ],
+  "baselines": {
+    "ridge_test_mae": 11.249072837150374,
+    "hist_gb_test_mae": 7.482910331325835
+  },
+  "sweep": [
+    {
+      "K": 1,
+      "val_mae": 11.389423140987565,
+      "test_mae": 11.249096666492793,
+      "oracle_val_mae": 11.389423140987564,
+      "iters": 1
+    },
+    {
+      "K": 2,
+      "val_mae": 7.856906541023971,
+      "test_mae": 8.163527133714709,
+      "oracle_val_mae": 6.312464757807623,
+      "iters": 36
+    },
+    {
+      "K": 3,
+      "val_mae": 6.09413500855886,
+      "test_mae": 6.37913645333511,
+      "oracle_val_mae": 3.6262821339923326,
+      "iters": 34
+    },
+    {
+      "K": 4,
+      "val_mae": 4.487876376550307,
+      "test_mae": 4.52030196018461,
+      "oracle_val_mae": 1.9678173473568654,
+      "iters": 24
+    },
+    {
+      "K": 5,
+      "val_mae": 4.306220293112293,
+      "test_mae": 4.284180372296387,
+      "oracle_val_mae": 1.6539527209205593,
+      "iters": 81
+    },
+    {
+      "K": 6,
+      "val_mae": 4.204739824576763,
+      "test_mae": 4.165519937433525,
+      "oracle_val_mae": 1.5429103999883578,
+      "iters": 70
+    },
+    {
+      "K": 8,
+      "val_mae": 5.0246141867629195,
+      "test_mae": 4.907326634032746,
+      "oracle_val_mae": 1.391086772191774,
+      "iters": 100
+    },
+    {
+      "K": 10,
+      "val_mae": 5.525372595222144,
+      "test_mae": 5.604701747361188,
+      "oracle_val_mae": 1.3864446677303714,
+      "iters": 84
+    },
+    {
+      "K": 12,
+      "val_mae": 5.664739926549909,
+      "test_mae": 5.6284228579169335,
+      "oracle_val_mae": 1.1890154464087244,
+      "iters": 49
+    },
+    {
+      "K": 16,
+      "val_mae": 5.703396500255315,
+      "test_mae": 5.906947569473775,
+      "oracle_val_mae": 1.0252249687043904,
+      "iters": 79
+    }
+  ],
+  "k_knee": 4,
+  "k_best_val": 6,
+  "alt_vs_em": {
+    "alt": {
+      "val_mae": 4.487876376550307,
+      "test_mae": 4.52030196018461,
+      "iters": 24,
+      "fit_seconds": 0.348,
+      "converged": true
+    },
+    "em": {
+      "val_mae": 4.515398625948679,
+      "test_mae": 5.177502207051076,
+      "iters": 34,
+      "fit_seconds": 0.607,
+      "converged": true
+    }
+  },
+  "tuned": {
+    "params": {
+      "optimizer": "alt",
+      "svm_C": 1,
+      "svm_gamma": 0.05,
+      "ridge": 0.1
+    },
+    "val_mae": 4.111193450404071,
+    "test_mae": 4.258859659690519,
+    "gate_accuracy_test": 0.72
+  },
+  "improvement_vs_ridge_pct": 62.14034950840111,
+  "improvement_vs_hist_gb_pct": 43.08551791858867
+}
