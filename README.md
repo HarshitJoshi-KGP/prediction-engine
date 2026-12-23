@@ -1,5 +1,7 @@
 # Probabilistic Prediction Engine
 
+[![tests](https://github.com/HarshitJoshi-KGP/prediction-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/HarshitJoshi-KGP/prediction-engine/actions/workflows/tests.yml)
+
 Estimates ozone (O₃) with a **mixture of linear regressions**: K simple regressors, each
 owning part of the data, and an SVM that decides which one handles a new sample. Built from
 scratch on NumPy, with two training algorithms (alternating minimisation and EM).
@@ -25,6 +27,18 @@ validate, newest 20% test. Errors are test MAE in µg/m³.
   partly because neighbouring hours are nearly identical and leak from test into training.
 
 ![MAE against K](outputs/beijing/mae_vs_k.png)
+
+## Dashboard
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Browse the Beijing results station by station, or train the model live on synthetic data and see what
+each regressor learned. To host it on Streamlit Community Cloud, set the main file to `app.py`. No secrets needed.
+
+![Dashboard](docs/dashboard.png)
 
 ## How it works
 
