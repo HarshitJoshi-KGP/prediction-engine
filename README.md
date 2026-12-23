@@ -1,7 +1,7 @@
 # Probabilistic Prediction Engine
 
 [![tests](https://github.com/HarshitJoshi-KGP/prediction-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/HarshitJoshi-KGP/prediction-engine/actions/workflows/tests.yml)
-[![Live demo](https://img.shields.io/badge/demo-Streamlit-ff4b4b.svg)](https://crmmjt3sjqmd3ns9bwfwpu.streamlit.app/)
+[![Live demo](https://img.shields.io/badge/demo-Streamlit-ff4b4b.svg)](https://lb7ay6fzz87pnhyvi5jnmc.streamlit.app/)
 
 Estimates ozone (O₃) with a **mixture of linear regressions**: K simple regressors, each
 owning part of the data, and an SVM that decides which one handles a new sample. Built from
